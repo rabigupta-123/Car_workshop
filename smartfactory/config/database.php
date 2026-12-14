@@ -3,12 +3,12 @@
  * SmartFactory MES - Database Configuration & Connection (PDO)
  */
 
-// Database connection settings (default XAMPP MariaDB credentials)
-define('DB_HOST', '127.0.0.1');
-define('DB_PORT', '3306');
-define('DB_NAME', 'smartfactory_mes');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+// Database connection settings (supports cloud env vars with XAMPP MariaDB defaults)
+define('DB_HOST', getenv('DB_HOST') ?: '127.0.0.1');
+define('DB_PORT', getenv('DB_PORT') ?: '3306');
+define('DB_NAME', getenv('DB_NAME') ?: 'smartfactory_mes');
+define('DB_USER', getenv('DB_USER') ?: 'root');
+define('DB_PASS', getenv('DB_PASS') !== false ? getenv('DB_PASS') : '');
 define('DB_CHARSET', 'utf8mb4');
 
 // Application metadata

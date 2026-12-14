@@ -1,0 +1,13 @@
+{
+    "name": "rabigupta-123/smartfactory-mes",
+    "description": "SmartFactory MES — Manufacturing Execution System built with PHP 8.2 (PDO) and MariaDB/MySQL.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*",
+        "ext-session": "*"
+    }
+}
