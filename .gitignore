@@ -1,6 +1,8 @@
 # Exclude duplicate submission bundle & archive from source repo
 SmartFactory_MES_Submission/
 SmartFactory_MES_Submission.zip
+NexaPlant_MES_Variant/
+NexaPlant_MES_Variant.zip
 
 # Temporary, log, and OS files
 *.log

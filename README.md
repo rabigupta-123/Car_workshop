@@ -4,7 +4,7 @@
 
 **Enterprise-grade SCADA-inspired Manufacturing Execution System built with PHP 8.2 (PDO), MariaDB, HTML5, CSS3, and Vanilla JavaScript.**
 
-[![SmartFactory MES CI](https://github.com/narayankhem26-source/Car-Workshop/actions/workflows/ci.yml/badge.svg)](https://github.com/narayankhem26-source/Car-Workshop/actions/workflows/ci.yml)
+[![SmartFactory MES CI](https://github.com/rabigupta-123/smartcarwash/actions/workflows/ci.yml/badge.svg)](https://github.com/rabigupta-123/smartcarwash/actions/workflows/ci.yml)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-10.4%2B-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![PDO](https://img.shields.io/badge/Database-PDO%20Prepared%20Statements-3295FF?style=for-the-badge)
@@ -167,9 +167,9 @@ erDiagram
 
 1. **Clone the repository** and copy `smartfactory/` into your XAMPP web root:
    ```bash
-   git clone https://github.com/narayankhem26-source/Car-Workshop.git
+   git clone https://github.com/rabigupta-123/smartcarwash.git
    ```
-   Copy `Car-Workshop/smartfactory/` to:
+   Copy `smartcarwash/smartfactory/` to:
    ```text
    C:\xampp\htdocs\smartfactory\
    ```
